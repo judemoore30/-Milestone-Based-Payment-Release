@@ -167,7 +167,6 @@
     )
   )
 )
-
 ;; Client deposits funds to project
 (define-public (deposit-funds (project-id uint) (amount uint))
   (let
