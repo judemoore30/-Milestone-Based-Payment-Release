@@ -216,7 +216,6 @@
     (ok true)
   )
 )
-
 ;; Client approves completed milestone
 (define-public (approve-milestone (project-id uint) (milestone-id uint))
   (let
