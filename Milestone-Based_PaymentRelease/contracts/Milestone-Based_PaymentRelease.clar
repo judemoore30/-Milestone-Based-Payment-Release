@@ -284,7 +284,6 @@
     (ok true)
   )
 )
-
 ;; Client can withdraw remaining funds if project is cancelled
 (define-public (withdraw-remaining (project-id uint))
   (let
