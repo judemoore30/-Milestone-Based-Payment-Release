@@ -192,7 +192,6 @@
     (ok true)
   )
 )
-
 ;; Contractor marks milestone as completed
 (define-public (complete-milestone (project-id uint) (milestone-id uint))
   (let
