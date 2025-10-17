@@ -137,7 +137,6 @@
     (ok project-id)
   )
 )
-
 ;; Helper for creating milestones
 (define-private (create-milestone-helper 
   (milestone-id uint)
