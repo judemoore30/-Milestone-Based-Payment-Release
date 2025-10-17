@@ -241,7 +241,6 @@
     (ok true)
   )
 )
-
 ;; Release payment for approved milestone
 (define-public (release-payment (project-id uint) (milestone-id uint))
   (let
